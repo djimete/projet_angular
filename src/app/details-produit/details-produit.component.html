@@ -1,0 +1,23 @@
+<div *ngFor="let produit of produits" class="border border-primary rounded-3 my-2 p-2">
+  <div>Details produits</div>
+  <div>
+    <img src="/images/{{produit.image}}" class="photo-profil"><br>
+    <span class="gs-form-label">id: </span>
+    <span class="gs-form-output-value">{{produit.id}}</span><br>
+
+    <span class="gs-form-label">nom: </span>
+    <span class="gs-form-output-value">{{produit.nom}}</span><br>
+
+    <span class="gs-form-label">description: </span>
+    <span class="gs-form-output-value">{{produit.description}}</span><br>
+
+    <span class="gs-form-label">prixUnitaire: </span>
+    <span class="gs-form-output-value">{{produit.prixUnitaire | currency:'EUR'}}</span>
+  </div>
+
+  <div class="mt-2">
+    <button class="btn btn-link">Voir details</button>
+    <button class="btn btn-outline-primary mx-2">Modifier</button>
+    <button class="btn btn-outline-danger">Supprimer</button>
+  </div>
+</div>
